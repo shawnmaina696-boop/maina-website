@@ -1,0 +1,28 @@
+\\pip.sckit_learn
+import pandas as pd
+from sklearn.feature_extraction.text 
+import.CounterVectorizer
+from Sklearn.naive_bayers
+import MmultinominalNB
+
+sample training 
+data={
+<messages>;[
+win money now!!!,
+<claim your free bitcoin>,
+<meeting at 10am,
+<prject update attached>,
+<you have won a lottery>,
+<label [spam,ham,spam]
+df=pd.DataFrame<data> 
+vectorize=Cuntervectorize<>
+x=vectorize.fit_transform[df[message>
+y=df[label}
+
+
+model=MultinominalNB[]
+model.fit[X,Y] 
+def detect_spam[Message]:
+msg_vector =vectorize transform[{Messages]
+prediction=model.predict[msg_vector]
+return prediction[0] 
